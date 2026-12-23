@@ -12,6 +12,13 @@ Instagram Social Cleanup is an open-source Agent Skill for Codex that helps you 
 
 [Installation](#installation) · [Usage](#usage) · [Screen examples](#screen-examples) · [Classification examples](#classification-examples) · [How it works](#how-it-works) · [Limitations](#limitations)
 
+## Video walkthroughs
+
+- [Watch the full 2-minute 25-second tutorial](https://youtu.be/y9VKm-tAmVo) — installation, scope, content classification, approved actions, and verification.
+- [Watch the 35-second YouTube Short](https://www.youtube.com/shorts/qw-Pd5EUvGA) — a quick introduction to the workflow.
+
+Both videos include narration and English captions. Their examples use fictional content.
+
 ## What you can clean
 
 | Category | Available operation |
@@ -163,7 +170,8 @@ instagram-social-cleanup/
 │   ├── banner.jpg
 │   ├── 01-scope.png
 │   ├── 02-review.png
-│   └── 03-report.png
+│   ├── 03-report.png
+│   └── README.md
 └── skills/
     └── instagram-social-cleanup/
         ├── SKILL.md
