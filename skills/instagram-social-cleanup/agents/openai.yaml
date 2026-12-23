@@ -1,0 +1,5 @@
+interface:
+  display_name: "Instagram Social Cleanup"
+  short_description: "Review Instagram posts, comments, likes and reposts"
+  default_prompt: "Use $instagram-social-cleanup to review my Instagram posts, comments, likes and reposts."
+
