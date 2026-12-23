@@ -6,11 +6,42 @@
 
 ![MIT License](https://img.shields.io/badge/License-MIT-8b5cf6.svg) ![Codex Agent Skill](https://img.shields.io/badge/Agent_Skill-Codex-181825.svg)
 
-**Review your Instagram history and expunge the content you no longer want associated with your account.**
+**Scan your history for potential harm. Review the report and choose what to remove.**
 
 Instagram Social Cleanup is an open-source Agent Skill for Codex that helps you review your own Instagram posts, comments, replies, photos, Reels, likes and reposts for potentially offensive or socially harmful content. It uses the language model's contextual judgment and Instagram's account controls to perform the cleanup you authorize.
 
 [Installation](#installation) · [Usage](#usage) · [Screen examples](#screen-examples) · [Classification examples](#classification-examples) · [How it works](#how-it-works) · [Limitations](#limitations)
+
+## Scan first, then decide what to remove
+
+**A scan-only request is read-only. It produces a findings report with zero account changes.** You can use the report on its own, or authorize a separate cleanup after reviewing it.
+
+1. **Scan your chosen categories.** Give Codex a scope and request the scan report.
+
+   ```text
+   Use $instagram-social-cleanup to scan my comments, posts, Reels, likes and reposts for potentially harmful content.
+   Show me the report with candidate IDs, dates, links, reasons and proposed actions where available.
+   Scan only. Do not remove anything.
+   ```
+
+2. **Review the findings.** The report distinguishes the following classifications.
+
+   | Classification | Examples |
+   | --- | --- |
+   | Clear match | Targeted harassment, bullying, degrading insults, identity-based slurs, threats, encouragement of violence, sexual harassment or humiliating disclosures. |
+   | Needs review | Ambiguous jokes or sarcasm, missing context, uncertain authorship or unavailable media. These await your judgment in targeted cleanup. |
+   | Keep | Respectful opinions, ordinary disagreement, constructive criticism, benign content and reporting or condemning harmful language. |
+
+3. **Approve what you want removed.** You can approve all clear matches, select specific items by their report IDs, or cancel. Ask Codex to run only the approved actions.
+
+   ```text
+   Remove only the clear matches I approved from the scan report.
+   Keep the uncertain cases pending and verify every completed action.
+   ```
+
+Approved authored comments, posts or Reels can be deleted, and your selected likes or supported reposts can be undone. Account-side deletion may be permanent, so recovery depends on the platform. Automatic targeted cleanup and complete-category cleanup require their own explicit authorization. A complete-category scan can be performed without approving deletion.
+
+See the [illustrated scan report and selective approval](#screen-examples) below.
 
 ## Video walkthroughs
 
@@ -95,6 +126,15 @@ At the beginning of a new cleanup, Codex asks you to choose the categories and h
 Deleting a post can remove its attached conversations and engagement. Instagram may hold deleted media in Recently deleted for a limited recovery period. Unlike and Undo repost remove the interaction with the original creator's content.
 
 ## Screen examples
+
+### Scan report and selective approval
+
+These generated illustrations use fictional content and example counts. They demonstrate the workflow in a compatible agent host. Actual report formatting, coverage and available platform actions may vary.
+
+![Illustrative read-only scan report with zero account changes](assets/cleanup-scan-report-example.jpg)
+
+![Illustrative selected approvals and verified cleanup actions](assets/cleanup-selective-approval-example.jpg)
+
 
 These illustrations contain fictional content and demonstrate the workflow. Actual prompts and interface controls depend on your Codex host and Instagram's current interface.
 
