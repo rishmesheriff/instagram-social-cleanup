@@ -45,14 +45,14 @@ See the [illustrated scan report and selective approval](#screen-examples) below
 
 ## Video walkthroughs
 
-The full walkthrough covers installation, choosing what to scan, reviewing findings, approving changes, and verifying the result. The short introduces the workflow.
+The 2:25 walkthrough covers installation, choosing what to scan, reviewing findings, approving changes, and verifying the result. The 35-second short introduces the workflow.
 
-| Platform | Watch |
-| --- | --- |
-| YouTube | [Full walkthrough (2:25)](https://youtu.be/y9VKm-tAmVo) · [Short (0:35)](https://www.youtube.com/shorts/qw-Pd5EUvGA) |
-| TikTok | [Watch the short](https://www.tiktok.com/@zidanerishme/video/7722590743189114126) |
-| Instagram | [Watch the Reel](https://www.instagram.com/rishme_sheriff/reel/DhUWXXIIcf6/) |
-| Pinterest | [Watch the video Pin](https://www.pinterest.com/pin/1019924646887916075/) |
+| Platform | Full walkthrough | Short |
+| --- | --- | --- |
+| YouTube | [Watch the walkthrough](https://youtu.be/y9VKm-tAmVo) | [Watch the Short](https://www.youtube.com/shorts/qw-Pd5EUvGA) |
+| TikTok | [Watch the walkthrough](https://www.tiktok.com/@zidanerishme/video/7722734216902872333) | [Watch the short](https://www.tiktok.com/@zidanerishme/video/7722590743189114126) |
+| Instagram | [Watch the full Reel](https://www.instagram.com/rishme_sheriff/reel/DhUbPzIIL3-/) | [Watch the short Reel](https://www.instagram.com/rishme_sheriff/reel/DhUWXXIIcf6/) |
+| Pinterest | [Watch the full video Pin](https://www.pinterest.com/pin/1019924646887928164/) | [Watch the short video Pin](https://www.pinterest.com/pin/1019924646887916075/) |
 
 Both videos are narrated, include English captions, and use fictional examples.
 
