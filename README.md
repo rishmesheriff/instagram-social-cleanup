@@ -10,7 +10,7 @@
 
 Instagram Social Cleanup is an open-source Agent Skill for Codex that helps you review your own Instagram posts, comments, replies, photos, Reels, likes and reposts for potentially offensive or socially harmful content. It uses the language model's contextual judgment and Instagram's account controls to perform the cleanup you authorize.
 
-[Installation](#installation) · [Usage](#usage) · [Screen examples](#screen-examples) · [Classification examples](#classification-examples) · [How it works](#how-it-works) · [Limitations](#limitations)
+[Installation](#installation) · [Usage](#usage) · [Video walkthroughs](#video-walkthroughs) · [Screen examples](#screen-examples) · [Classification examples](#classification-examples) · [How it works](#how-it-works) · [Limitations](#limitations)
 
 ## Scan first, then decide what to remove
 
@@ -45,10 +45,16 @@ See the [illustrated scan report and selective approval](#screen-examples) below
 
 ## Video walkthroughs
 
-- [Watch the full 2-minute 25-second tutorial](https://youtu.be/y9VKm-tAmVo) — installation, scope, content classification, approved actions, and verification.
-- [Watch the 35-second YouTube Short](https://www.youtube.com/shorts/qw-Pd5EUvGA) — a quick introduction to the workflow.
+The full walkthrough covers installation, choosing what to scan, reviewing findings, approving changes, and verifying the result. The short introduces the workflow.
 
-Both videos include narration and English captions. Their examples use fictional content.
+| Platform | Watch |
+| --- | --- |
+| YouTube | [Full walkthrough (2:25)](https://youtu.be/y9VKm-tAmVo) · [Short (0:35)](https://www.youtube.com/shorts/qw-Pd5EUvGA) |
+| TikTok | [Watch the short](https://www.tiktok.com/@zidanerishme/video/7722590743189114126) |
+| Instagram | [Watch the Reel](https://www.instagram.com/rishme_sheriff/reel/DhUWXXIIcf6/) |
+| Pinterest | [Watch the video Pin](https://www.pinterest.com/pin/1019924646887916075/) |
+
+Both videos are narrated, include English captions, and use fictional examples.
 
 ## What you can clean
 
